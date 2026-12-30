@@ -1,0 +1,23 @@
+{
+  "formaat": 1,
+  "id": "land-jp",
+  "versie": "1.0.1",
+  "doet": {
+    "rijdt": "links",
+    "kenteken": [
+      241,
+      241,
+      238
+    ],
+    "politie": [
+      244,
+      245,
+      246
+    ],
+    "streep": [
+      18,
+      19,
+      22
+    ]
+  }
+}

@@ -9,9 +9,9 @@
   "beschrijvingen": {
     "en": "Drive on the left, Japanese signs and traffic lights, short plates with green digits, and black-and-white police cars."
   },
-  "versie": "1.0.0",
+  "versie": "1.0.1",
   "engineMin": "2.6.0",
-  "engineMax": "2.6.0",
+  "engineMax": "2.6.2",
   "maker": {
     "naam": "jwhengeveld"
   },

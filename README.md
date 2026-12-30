@@ -5,7 +5,7 @@ Links rijden, Japanse borden en verkeerslichten, korte kentekens met groene cijf
 
 [![Gebruik dit land](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-jp)
 
-Versie 1.0.0, 3 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.0.1, 3 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -50,7 +50,7 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 Drive on the left, Japanese signs and traffic lights, short plates with green digits, and black-and-white police cars.
 
-Version 1.0.0, 3 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.0.1, 3 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 
