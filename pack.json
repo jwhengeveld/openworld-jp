@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jwhengeveld/openworld-engine/main/docs/schema/pack-2.schema.json",
+  "formaat": 2,
+  "soort": "land",
+  "id": "land-jp",
+  "naam": "Japan",
+  "regio": "JP",
+  "beschrijving": "Links rijden, Japanse borden en verkeerslichten, korte kentekens met groene cijfers, en politie in zwart en wit.",
+  "beschrijvingen": {
+    "en": "Drive on the left, Japanese signs and traffic lights, short plates with green digits, and black-and-white police cars."
+  },
+  "versie": "1.0.0",
+  "engineMin": "2.6.0",
+  "engineMax": "2.6.0",
+  "maker": {
+    "naam": "jwhengeveld"
+  },
+  "repository": "https://github.com/jwhengeveld/openworld-jp",
+  "licentie": {
+    "gegevens": "zie bronvermelding",
+    "code": "zie LICENSE",
+    "beelden": "zie LICENSE"
+  },
+  "bronvermelding": [
+    "Borden, strepen en kentekens: zelf getekend"
+  ],
+  "code": {
+    "ingang": [
+      "land.js"
+    ]
+  },
+  "extra": {},
+  "aantalBestanden": 1,
+  "totaalBytes": 2938,
+  "bestanden": [
+    { "pad": "land.js", "grootte": 2938, "hash": "9212541a5e906a77e5b61a986cdbf4a0cac7c4236fbaae0604d654b5fd27ac5f" }
+  ]
+}
