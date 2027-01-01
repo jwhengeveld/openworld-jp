@@ -5,13 +5,13 @@
   "id": "land-jp",
   "naam": "Japan",
   "regio": "JP",
-  "beschrijving": "Links rijden, Japanse borden en verkeerslichten, korte kentekens met groene cijfers, en politie in zwart en wit.",
+  "beschrijving": "Links rijden, Japanse borden, korte kentekens met groene cijfers, zwart-witte politie, lichte tegelgevels, groene expressways en Shinkansen-/JR-treinkleuren.",
   "beschrijvingen": {
-    "en": "Drive on the left, Japanese signs and traffic lights, short plates with green digits, and black-and-white police cars."
+    "en": "Drive on the left, Japanese signs, short green-on-white plates, black-and-white police, light tile facades, green expressways and Shinkansen/JR train liveries."
   },
-  "versie": "1.0.1",
-  "engineMin": "2.6.0",
-  "engineMax": "2.6.2",
+  "versie": "1.1.0",
+  "engineMin": "2.9.0",
+  "engineMax": "2.9.0",
   "maker": {
     "naam": "jwhengeveld"
   },
@@ -22,7 +22,7 @@
     "beelden": "zie LICENSE"
   },
   "bronvermelding": [
-    "Borden, strepen en kentekens: zelf getekend"
+    "Borden, strepen, gevelpalet en kentekens: zelf getekend / openbaar"
   ],
   "code": {
     "ingang": [
@@ -30,9 +30,18 @@
     ]
   },
   "extra": {},
-  "aantalBestanden": 1,
-  "totaalBytes": 2938,
+  "aantalBestanden": 10,
+  "totaalBytes": 4537,
   "bestanden": [
-    { "pad": "land.js", "grootte": 2938, "hash": "9212541a5e906a77e5b61a986cdbf4a0cac7c4236fbaae0604d654b5fd27ac5f" }
+    { "pad": "ambulance.js", "grootte": 116, "hash": "6d327bb1ccb6e68356272a46d268983911aab5f9ded4dfd0b63bd9ab62a853e6" },
+    { "pad": "automix.js", "grootte": 261, "hash": "4a14a9fa9c466fb5981482b5af2a5a79e8218f8c598c358d9ccd8c60f5fd966a" },
+    { "pad": "borden.js", "grootte": 1884, "hash": "ea2c31b2d1d09203aab6b2eb91d84fc95a84ca130e89234529d6b0d230e3ce72" },
+    { "pad": "gevels.js", "grootte": 348, "hash": "3ed4d4bfeb1f4c27923f58a336d451d7794dad7928e5f79c955246ac87728c7e" },
+    { "pad": "kenteken.js", "grootte": 99, "hash": "f01c306fdefd0b51df8665bdd685e0a69c7e35533ebefdaca08dacd7489ceb5f" },
+    { "pad": "land.js", "grootte": 734, "hash": "f991bbb25383ea8d04427244a42c495e43ab3c052dac309be0f232a3e3b5961a" },
+    { "pad": "modellen.js", "grootte": 273, "hash": "d045e0a7fda0d55f99642f8379fbd0266e26a39309650e5eedddb51453da7c48" },
+    { "pad": "politie.js", "grootte": 97, "hash": "b661c899174ec1fbc3ebe4662ddcdfa518222f580589569a4545eb28fe9274d5" },
+    { "pad": "snelwegen.js", "grootte": 330, "hash": "c0c5d71af6b8f5ab59c63f68498609b9f64891e46a2fce38292191d7139768bd" },
+    { "pad": "treinen.js", "grootte": 395, "hash": "18824ae371e366d3c5e6621c3e81d75c628bdd1d6178fdb759a15cfa59b58af1" }
   ]
 }
